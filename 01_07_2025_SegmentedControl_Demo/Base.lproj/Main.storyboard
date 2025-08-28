@@ -57,7 +57,7 @@
                     </view>
                     <connections>
                         <outlet property="menuItemSegmentedControl" destination="wbH-Zq-lDO" id="XUZ-zT-WHo"/>
-                        <outlet property="nonVegMenuItemsViewController" destination="pec-jf-qHI" id="jW1-9L-fkt"/>
+                        <outlet property="nonVegMenuItemsContainerView" destination="pec-jf-qHI" id="jW1-9L-fkt"/>
                         <outlet property="vegetarianMenuItemsContainerView" destination="PpD-vu-Mag" id="5iP-KA-DUV"/>
                     </connections>
                 </viewController>
@@ -97,6 +97,7 @@
                                 </prototypes>
                             </tableView>
                         </subviews>
+                        <viewLayoutGuide key="safeArea" id="W0R-97-UHq"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="8Wr-cH-dQs" firstAttribute="top" secondItem="5te-pt-A5C" secondAttribute="top" constant="20" id="IFf-dC-UkK"/>
@@ -145,6 +146,7 @@
                                 </prototypes>
                             </tableView>
                         </subviews>
+                        <viewLayoutGuide key="safeArea" id="1gx-lQ-xsg"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
                             <constraint firstAttribute="trailing" secondItem="XBS-KT-fxp" secondAttribute="trailing" constant="20" id="C6M-5e-bLa"/>

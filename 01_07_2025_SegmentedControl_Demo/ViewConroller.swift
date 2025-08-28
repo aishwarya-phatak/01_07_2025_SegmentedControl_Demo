@@ -11,7 +11,7 @@ class ViewConroller: UIViewController {
     
     @IBOutlet var menuItemSegmentedControl: UISegmentedControl!
     @IBOutlet var vegetarianMenuItemsContainerView: UIView!
-    @IBOutlet var nonVegMenuItemsViewController: UIView!
+    @IBOutlet var nonVegMenuItemsContainerView: UIView!
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -19,10 +19,16 @@ class ViewConroller: UIViewController {
         let vegMenuItemsViewController = VegMenuItemsViewController()
         let nonVegMenuItemsViewController = NonVegMenuItemsViewController()
         
+        vegetarianMenuItemsContainerView.isHidden = true
+        nonVegMenuItemsContainerView.isHidden = true
+        
         if menuItemSegmentedControl.selectedSegmentIndex == 0 {
-            self.present(vegMenuItemsViewController, animated: true)
+            vegetarianMenuItemsContainerView.isHidden = false
+            nonVegMenuItemsContainerView.isHidden = true
         }else{
-            self.present(nonVegMenuItemsViewController, animated: true)
+            vegetarianMenuItemsContainerView.isHidden = true
+            nonVegMenuItemsContainerView.isHidden = false
+            
         }
     }
 }
